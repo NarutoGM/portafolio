@@ -74,7 +74,9 @@ export const PROJECTS_DATA: Project[] = [
       "/img/projects/siga/1.webp",
       "/img/projects/siga/2.webp",
       "/img/projects/siga/3.webp",
-      "/img/projects/siga/4.webp"
+      "/img/projects/siga/4.webp",
+      "/img/projects/siga/5.webp",
+      "/img/projects/siga/6.webp"
     ],
     isFreelance: true,
     hasLogin: true,
