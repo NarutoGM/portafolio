@@ -100,7 +100,7 @@ const Certificates: React.FC = () => {
                       href={cert.pdfUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider bg-[#E11C23] text-black px-4 py-2 border-2 border-[#E11C23] hover:bg-white hover:border-white transition-colors"
+                      className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-white hover:underline transition-colors"
                     >
                       <span>Ver certificado</span>
                       <ExternalLink size={14} />

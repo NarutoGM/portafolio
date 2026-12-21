@@ -18,17 +18,18 @@ const Navbar: React.FC = () => {
     { name: 'Inicio', href: '#inicio' },
     { name: 'Experiencia', href: '#experiencia' },
     { name: 'Proyectos', href: '#proyectos' },
+    { name: 'Certificados', href: '#certificados' },
   ];
 
   return (
     <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-[#0F0F0F]/95 backdrop-blur-md border-b border-[#E11C23]/20 py-4' : 'bg-transparent py-6'}`}>
       <div className="container mx-auto px-6 flex justify-between items-center">
         <a href="#" className="text-3xl font-['Anton'] tracking-wider text-white">
-          Fernando Pantoja<span className="text-[#E11C23]">.</span>
+          Fernando<span className="text-[#E11C23]">.dev</span>
         </a>
 
         {/* Desktop Menu */}
-        <div className="hidden md:flex gap-8 items-center">
+        <div className="hidden lg:flex gap-8 items-center">
           {navLinks.map((link) => (
             <a 
               key={link.name} 
@@ -48,7 +49,7 @@ const Navbar: React.FC = () => {
 
         {/* Mobile Menu Button */}
         <button 
-          className="md:hidden text-white"
+          className="lg:hidden text-white"
           onClick={() => setIsOpen(!isOpen)}
         >
           {isOpen ? <X size={32} /> : <Menu size={32} />}
@@ -57,7 +58,7 @@ const Navbar: React.FC = () => {
 
       {/* Mobile Menu Overlay */}
       {isOpen && (
-        <div className="md:hidden absolute top-full left-0 w-full bg-[#0F0F0F] border-t-2 border-[#E11C23] p-6 flex flex-col gap-4 shadow-2xl z-50">
+        <div className="lg:hidden absolute top-full left-0 w-full bg-[#0F0F0F] border-t-2 border-[#E11C23] p-6 flex flex-col gap-4 shadow-2xl z-50">
           {navLinks.map((link) => (
             <a 
               key={link.name} 

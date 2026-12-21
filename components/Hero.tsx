@@ -7,14 +7,13 @@ import { PROFILE_IMAGE_URL, WHATSAPP_NUMBER } from '@/utils/constants';
 const Hero: React.FC = () => {
   return (
     <section id="inicio" className="relative min-h-[80vh] flex items-center justify-center pt-28 pb-12 overflow-hidden bg-[#0F0F0F]">
+      {/* Background noise/grid */}
+      <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:40px_40px] opacity-50"></div>
       <div className="container mx-auto px-6 relative z-10">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
 
           {/* --- LEFT COLUMN: IMAGE --- */}
-          <div className="lg:col-span-5 order-2 lg:order-1 relative flex justify-center lg:justify-start">
-
-            {/* Background Geometric Shape */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-[#B31217] rounded-full blur-3xl opacity-30 -z-10"></div>
+          <div className="lg:col-span-5 order-2 lg:order-1 relative hidden lg:flex justify-center lg:justify-start">
 
             {/* Collage Container */}
             <div className="relative w-72 md:w-96 aspect-[3/4] rotate-[-3deg]">
