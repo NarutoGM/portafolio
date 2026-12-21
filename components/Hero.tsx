@@ -63,26 +63,17 @@ const Hero: React.FC = () => {
 
               <h2 className="text-3xl md:text-4xl font-['Poppins'] font-bold leading-tight">
                 Soy Fernando <br />
-                <span className="bg-white text-[#0F0F0F] px-2 inline-block -rotate-1 mx-1">Desarrollador Web</span>
-
+                <span className="bg-white text-[#0F0F0F] px-2 inline-block -rotate-1 mx-1">Dev Full Stack</span>
+                <span className="bg-[#E11C23] text-white px-2 inline-block rotate-1 mx-1 mt-2">&amp; Analista de Datos</span>
               </h2>
 
               <p className="text-gray-300 font-normal text-lg md:text-xl max-w-xl leading-relaxed">
-                Especializado en <span className="text-[#E11C23] font-bold">desarrollo web full stack</span>, creación de <span className="text-[#E11C23] font-bold">apps móviles</span> y diseño de <span className="text-[#E11C23] font-bold">arquitecturas eficientes</span> para automatizar y escalar soluciones digitales.
+                Especializado en <span className="text-[#E11C23] font-bold">desarrollo web full stack</span>, con conocimientos en <span className="text-[#E11C23] font-bold">apps móviles (React Native / Flutter)</span> y <span className="text-[#E11C23] font-bold">análisis de datos</span> para automatizar procesos, visualizar métricas y escalar soluciones digitales.
               </p>
 
 
               {/* Call to Action Area */}
               <div className="pt-8 flex flex-col md:flex-row items-start md:items-center gap-6 relative">
-
-                {/* Handwritten Arrow */}
-                <div className="absolute -top-8 right-50 w-24 h-24 hidden md:block opacity-80 rotate-12">
-                  <svg viewBox="0 0 100 100" fill="none" stroke="white" strokeWidth="2">
-                    <path d="M10,10 Q50,50 50,80" strokeDasharray="5,5" />
-                    <path d="M40,70 L50,80 L60,70" />
-                    <text x="95" y="40" stroke="none" fill="white" fontFamily="Gochi Hand" fontSize="14" textAnchor="end">CV Here!</text>
-                  </svg>
-                </div>
 
                 <div className="flex flex-col sm:flex-row gap-4 w-full md:w-auto">
                   <a
@@ -91,7 +82,7 @@ const Hero: React.FC = () => {
                     rel="noopener noreferrer"
                     className="group relative bg-white text-[#0F0F0F] font-black font-['Poppins'] text-lg py-4 px-8 border-2 border-transparent hover:border-[#E11C23] hover:text-[#E11C23] transition-all shadow-[6px_6px_0px_0px_#E11C23] flex items-center justify-center gap-3 uppercase tracking-wider"
                   >
-                    <span className="relative z-10">Cotizar Ahora</span>
+                    <span className="relative z-10">Escríbeme Ahora</span>
                     <ArrowRight size={24} strokeWidth={3} className="relative z-10 group-hover:translate-x-1 transition-transform" />
                   </a>
 

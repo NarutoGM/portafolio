@@ -1,16 +1,17 @@
 import React from 'react';
 import Image from 'next/image';
-import { GraduationCap, Languages, Terminal, Wrench, Workflow, Server, Send } from 'lucide-react';
+import { GraduationCap, Languages, Terminal, Workflow, Server, Send, Award, BarChart3, Eye } from 'lucide-react';
 import {
     IconBrandNextjs,
     IconBrandReact,
+    IconBrandFlutter,
     IconBrandVue,
     IconBrandAngular,
     IconBrandDocker,
     IconBrandGithub,
     IconBrandAndroid,
 } from '@tabler/icons-react';
-import { SiNestjs, SiAndroidstudio } from "react-icons/si"
+import { SiNestjs } from "react-icons/si"
 
 
 const Education: React.FC = () => {
@@ -86,19 +87,42 @@ const Education: React.FC = () => {
                                 </div>
                             </div>
                         </div>
-                        {/* Tools Section */}
+
+                        {/* Certificates Section */}
                         <div>
                             <h3 className="inline-block bg-[#0F0F0F] text-white font-['Anton'] text-3xl px-4 py-2 uppercase tracking-wide mb-8 rotate-1 shadow-[6px_6px_0px_0px_#E11C23]">
-                                <Wrench className="inline-block mr-2 -mt-1" size={24} />
-                                Herramientas
+                                <Award className="inline-block mr-2 -mt-1" size={24} />
+                                Certificados
                             </h3>
                             <div className="bg-white border-2 border-[#0F0F0F] p-6 shadow-[6px_6px_0px_0px_#0F0F0F] space-y-4">
-                                <div className="flex items-center gap-3">
-                                    <SiAndroidstudio size={22} className="text-[#0F0F0F]" />
-                                    <span className="font-bold text-base uppercase tracking-wider">Android Studio</span>
+                                <div className="flex items-start justify-between gap-4 border-b border-[#0F0F0F]/10 pb-4">
+                                    <div>
+                                        <h4 className="font-bold text-base uppercase tracking-wider">Introducción a Power BI</h4>
+                                        <p className="text-sm text-gray-600 mt-1">UPC · Becas Grupo Romero · 05 hrs</p>
+                                        <p className="text-xs text-gray-500 mt-1">Emitido: 19/12/26</p>
+                                    </div>
+                                    <div className="flex items-center gap-2 shrink-0">
+                                        <span className="bg-[#0F0F0F] text-white text-xs font-bold uppercase px-2 py-1 border border-[#0F0F0F]">
+                                            Completado
+                                        </span>
+                                        <a
+                                            href="#certificados"
+                                            title="Ver detalle del certificado"
+                                            aria-label="Ver detalle del certificado"
+                                            className="p-1.5 border-2 border-[#0F0F0F] bg-white text-[#0F0F0F] hover:bg-[#E11C23] hover:text-white transition-colors"
+                                        >
+                                            <Eye size={16} />
+                                        </a>
+                                    </div>
                                 </div>
-                                <div className="flex items-center gap-3 border-t border-gray-100 pt-3">
-                                    <span className="font-bold text-base uppercase tracking-wider">Antigravity</span>
+                                <div className="flex items-start justify-between gap-4">
+                                    <div>
+                                        <h4 className="font-bold text-base uppercase tracking-wider">Análisis de Datos con Power BI</h4>
+                                        <p className="text-sm text-gray-600 mt-1">Becas Grupo Romero · Dashboards e indicadores</p>
+                                    </div>
+                                    <span className="shrink-0 bg-[#E11C23] text-white text-xs font-bold uppercase px-2 py-1 border border-[#0F0F0F]">
+                                        En curso
+                                    </span>
                                 </div>
                             </div>
                         </div>
@@ -118,6 +142,7 @@ const Education: React.FC = () => {
                                 <SkillRow name="Next.js" level={5} icon={<IconBrandNextjs size={24} />} />
                                 <SkillRow name="React" level={5} icon={<IconBrandReact size={24} />} />
                                 <SkillRow name="React Native" level={4} icon={<IconBrandReact size={24} />} />
+                                <SkillRow name="Flutter" level={3} icon={<IconBrandFlutter size={24} />} />
                                 <SkillRow name="Vue.js" level={3} icon={<IconBrandVue size={24} />} />
                                 <SkillRow name="Angular" level={3} icon={<IconBrandAngular size={24} />} />
                                 <SkillRow name="n8n" level={5} icon={<Workflow size={24} />} />
@@ -126,6 +151,7 @@ const Education: React.FC = () => {
                                 <SkillRow name="Postman" level={5} icon={<Send size={24} />} />
                                 <SkillRow name="Git / GitHub" level={5} icon={<IconBrandGithub size={24} />} />
                                 <SkillRow name="NestJS" level={4} icon={<SiNestjs size={24} />} />
+                                <SkillRow name="Power BI" level={3} icon={<BarChart3 size={24} />} />
                             </div>
                         </div>
 
