@@ -1,6 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
-import { GraduationCap, Languages, Terminal, Workflow, Server, Send, Award, BarChart3, Eye } from 'lucide-react';
+import { GraduationCap, Languages, Terminal, Workflow, Server, Send, Award, BarChart3 } from 'lucide-react';
 import {
     IconBrandNextjs,
     IconBrandReact,
@@ -98,27 +98,17 @@ const Education: React.FC = () => {
                                 <div className="flex items-start justify-between gap-4 border-b border-[#0F0F0F]/10 pb-4">
                                     <div>
                                         <h4 className="font-bold text-base uppercase tracking-wider">Introducción a Power BI</h4>
-                                        <p className="text-sm text-gray-600 mt-1">UPC · Becas Grupo Romero · 05 hrs</p>
+                                        <p className="text-sm text-gray-600 mt-1">05 hrs · Reportes visuales y dashboards</p>
                                         <p className="text-xs text-gray-500 mt-1">Emitido: 19/12/26</p>
                                     </div>
-                                    <div className="flex items-center gap-2 shrink-0">
-                                        <span className="bg-[#0F0F0F] text-white text-xs font-bold uppercase px-2 py-1 border border-[#0F0F0F]">
-                                            Completado
-                                        </span>
-                                        <a
-                                            href="#certificados"
-                                            title="Ver detalle del certificado"
-                                            aria-label="Ver detalle del certificado"
-                                            className="p-1.5 border-2 border-[#0F0F0F] bg-white text-[#0F0F0F] hover:bg-[#E11C23] hover:text-white transition-colors"
-                                        >
-                                            <Eye size={16} />
-                                        </a>
-                                    </div>
+                                    <span className="shrink-0 bg-[#0F0F0F] text-white text-xs font-bold uppercase px-2 py-1 border border-[#0F0F0F]">
+                                        Completado
+                                    </span>
                                 </div>
                                 <div className="flex items-start justify-between gap-4">
                                     <div>
                                         <h4 className="font-bold text-base uppercase tracking-wider">Análisis de Datos con Power BI</h4>
-                                        <p className="text-sm text-gray-600 mt-1">Becas Grupo Romero · Dashboards e indicadores</p>
+                                        <p className="text-sm text-gray-600 mt-1">Dashboards e indicadores</p>
                                     </div>
                                     <span className="shrink-0 bg-[#E11C23] text-white text-xs font-bold uppercase px-2 py-1 border border-[#0F0F0F]">
                                         En curso
