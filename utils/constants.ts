@@ -43,6 +43,18 @@ export const EXPERIENCE_DATA: Experience[] = [
 
 export const PROJECTS_DATA: Project[] = [
   {
+    id: "powerbi-ventas",
+    title: "Dashboard de Ventas (Power BI)",
+    description: "Reporte interactivo de ventas construido con modelo estrella (tablas de hechos y dimensiones), filtros por año y país, y análisis por mes, categoría y vendedor.",
+    tech: ["Power BI", "Modelado de Datos", "Análisis de Datos"],
+    image: "/img/projects/powerbi/1.jpg",
+    images: ["/img/projects/powerbi/1.jpg"],
+    isFreelance: false,
+    hasLogin: false,
+    isPrivate: true,
+    date: "2026-12-23"
+  },
+  {
     id: "hotel-mobile-app",
     title: "App Móvil de Reservas Hoteleras",
     description: "Maqueta y prototipo de aplicación móvil para reservas de habitaciones, catálogo con calificaciones y reseñas, autenticación, validación de pagos, y tablero de reservas activas.",
