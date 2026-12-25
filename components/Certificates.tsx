@@ -3,6 +3,18 @@ import { Award, ExternalLink } from 'lucide-react';
 
 const CERTIFICATES_DETAIL = [
   {
+    id: 'analisis-datos-power-bi',
+    title: 'Análisis de Datos con Power BI',
+    issuer: 'UPC · Becas Grupo Romero',
+    issuedAt: '25/12/2026',
+    hours: '10 horas académicas',
+    code: 'Ircm8lz3dz',
+    pdfUrl: '/certificados/analisis-datos-power-bi-upc.pdf',
+    description:
+      'Curso enfocado en utilizar Power BI para convertir datos en dashboards (paneles con indicadores) fáciles de entender. Abarcó leer y crear dashboards, ordenar los datos en un modelo y construir indicadores, cerrando con un ejercicio práctico integrador.',
+    tags: ['Power BI', 'Dashboards', 'Modelado de datos', 'Indicadores'],
+  },
+  {
     id: 'intro-power-bi',
     title: 'Introducción a Power BI',
     issuer: 'UPC · Becas Grupo Romero',

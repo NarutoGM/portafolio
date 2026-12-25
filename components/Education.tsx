@@ -108,10 +108,11 @@ const Education: React.FC = () => {
                                 <div className="flex items-start justify-between gap-4">
                                     <div>
                                         <h4 className="font-bold text-base uppercase tracking-wider">Análisis de Datos con Power BI</h4>
-                                        <p className="text-sm text-gray-600 mt-1">Dashboards e indicadores</p>
+                                        <p className="text-sm text-gray-600 mt-1">10 hrs · Dashboards e indicadores</p>
+                                        <p className="text-xs text-gray-500 mt-1">Emitido: 25/12/26</p>
                                     </div>
-                                    <span className="shrink-0 bg-[#E11C23] text-white text-xs font-bold uppercase px-2 py-1 border border-[#0F0F0F]">
-                                        En curso
+                                    <span className="shrink-0 bg-[#0F0F0F] text-white text-xs font-bold uppercase px-2 py-1 border border-[#0F0F0F]">
+                                        Completado
                                     </span>
                                 </div>
                             </div>
